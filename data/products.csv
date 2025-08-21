@@ -1,0 +1,9 @@
+Project,Product,Units_Sold,Unit_Price,Cost_Per_Unit
+P001,Web Frontend,1000,50,30
+P001,Web Backend,1000,75,45
+P002,iOS App,500,100,60
+P002,Android App,300,80,50
+P003,CRM Module,200,200,120
+P003,API Gateway,150,150,90
+P004,Migration Tool,100,300,180
+P005,Cloud Service,80,500,300
